@@ -1,9 +1,12 @@
 # Proyecto:
+
 Desarrollo de un sistema de deteccion de imágenes borrosas/fuera de foco .
 
-## Objetivo: desarrollar un sistema que permita detectar de forma automatica que imágenes son borrosas o fuera de foco, para esto contara con un threshold que se definira y una carpeta de archivos de imágenes para analizar
+## Objetivo: 
+Desarrollar un sistema que permita detectar de forma automatica que imágenes son borrosas o fuera de foco, para esto contara con un threshold que se definira y una carpeta de archivos de imágenes para analizar
 
-## Metodo: se desarrollara un sistema de IA que pueda determinar el porcentaje de desenfoque que tiene una imagen y pueda clasificarla como borrosa o no. 
+## Metodo: 
+Se desarrollara un sistema de IA que pueda determinar el porcentaje de desenfoque que tiene una imagen y pueda clasificarla como borrosa o no. 
 
 Para esto se realizarán investigaciones sobre trabajos relacionados, se evaluara su funcionalidad, ventaja y desventaja y se seleccionara un modelo a seguir.
 
