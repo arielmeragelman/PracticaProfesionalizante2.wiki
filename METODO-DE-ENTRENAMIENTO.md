@@ -7,6 +7,10 @@ model.compile(optimizer='adam',
 El método es el último paso para definir un modelo y especifica como se va a entrenar.
 
 Para nuestro caso establecimos la funcion de pérdida (para analizar el error acumulado) usando categorical_crossentropy
+Recomendamos leer sobre los metodos de analisis de perdida de la siguiente nota:
+https://logongas.es/doku.php?id=clase:iabd:pia:2eval:tema07
+El modelo actualmente entrenado con categorial_cossentropy podria cambiarse y usar **binary_crossentropy** considerando que estamos trabajando bajo un esquema de clasificacion entre dos opciones podriamos optar por el modelo binario 
+
 
 El optimizador que es utilizado para recalcular los pesos de la matriz neuronal es el "adam" 
 Recordamos que el optimizador es el encargado de definir la funcion para modificar los valores de la matriz de peso en funcion de los valores obtenidos durante el ciclo actual de entrenamiento, en el caso de los modelos full connected de deep learning se trabaja con el concepto de backpropagation.
@@ -17,4 +21,15 @@ Sugerimos fuertemente el siguiente documento para comprender el rendimiento de a
 https://velascoluis.medium.com/optimizadores-en-redes-neuronales-profundas-un-enfoque-pr%C3%A1ctico-819b39a3eb5
 
 Por último las métricas para analizar el modelo se establecieron con metrics en "accuracy"
-
+Esto sirve para analizar la eficiencia del modelo al predecir valores posterior al entrenamiento, es decir con el modelo ya entrenado.
+Entre las opciones que podriamos haber usado y se podrian modificar esta:
+Clasificación con 2 posibles valores
+Binary Crossentropy
+Accuracy
+Precision
+Recall o Sensitivity
+F1-score
+Area under the curve (AUC)
+Clasificación con más de 2 posibles valores
+Categorical Crossentropy
+Categorical Accuracy
