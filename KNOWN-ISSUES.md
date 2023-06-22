@@ -1,0 +1,1 @@
+Con la finalidad de ampliar el conocimiento sobre los pasos y errores se añade esta pagina para ir recapitulando los mismos.
