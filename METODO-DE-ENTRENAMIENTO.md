@@ -33,3 +33,7 @@ Area under the curve (AUC)
 Clasificación con más de 2 posibles valores
 Categorical Crossentropy
 Categorical Accuracy
+
+
+![image](https://github.com/arielmeragelman/PracticaProfesionalizante2/assets/24549558/a7e2f4d0-2c2a-49cb-9d61-476caded2c4a)
+
